@@ -6,11 +6,6 @@
    LOCAL FONTS
 ========================================= */
 
-
-/* =========================================
-   LOCAL FONTS
-========================================= */
-
 @font-face {
   font-family: "Great Vibes";
   src: url("../assets/font/great-vibes/great-vibes-latin-400-normal.woff2") format("woff2");
@@ -347,11 +342,11 @@ select {
 
 @media (max-width: 650px) {
   .site-header {
-    min-height: 85px;
-    padding: 18px 6%;
+    min-height: auto;
+    padding: 28px 6% 18px;
     align-items: flex-start;
     flex-direction: column;
-    gap: 9px;
+    gap: 13px;
   }
 
   .brand-script {

@@ -5,8 +5,6 @@
 
   const form = document.getElementById("request-form");
 
-  const storySummary = document.getElementById("story-summary").value.trim();
-
   if (!form) return;
 
   form.addEventListener("submit", event => {
@@ -18,6 +16,7 @@
     const wattpadUser = document.getElementById("wattpad-user").value.trim();
     const storyGenre = document.getElementById("story-genre").value.trim();
     const storyLink = document.getElementById("story-link").value.trim();
+    const storySummary = document.getElementById("story-summary").value.trim();
 
     const message = [
         "*SOLICITUD DE PORTADA - PORTADAS B.STAR*",
