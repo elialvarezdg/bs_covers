@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0720">
+  <meta name="description" content="Portafolio visual de portadas diseñadas para Wattpad.">
+  <title>B. Star</title>
+  <link rel="stylesheet" href="./app/css/style.css">
+  <script src="./app/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Portadas B.Star, inicio">
+      <span class="brand-script">Proyecto B. Star</span>
+    </a>
+    <a class="header-cta" href="./app/view/application.html">
+      Solicita un diseño
+    </a>
+  </header>
+
+  <main>
+
+    <section class="catalog" aria-label="Catálogo de portadas">
+      <div class="catalog-toolbar">
+        <div class="filters">
+          <input id="search-input" type="search" placeholder="Escribe un título o autor..." autocomplete="off">
+          <label class="visually-hidden" for="genre-filter">Filtrar por género</label>
+          <select id="genre-filter">
+            <option value="">Todos los géneros</option>
+          </select>
+        </div>
+        <p id="results-count" class="results-count" aria-live="polite"></p>
+      </div>
+
+      <div id="gallery" class="gallery" aria-live="polite">
+        <p class="state-message">Cargando portadas...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Diseño y desarrollo por Eli Alvarez</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,189 @@
+/* =========================================
+   PORTADAS B.STAR
+   FORMULARIO DE SOLICITUD
+========================================= */
+
+a {
+    text-decoration: none;
+    color: #D1B8FF;
+}
+
+
+.request-main {
+  width: min(680px, 88%);
+  margin: 0 auto;
+}
+
+.request-section {
+  padding: 55px 0 100px;
+}
+
+/* ENCABEZADO */
+
+.request-heading {
+  margin-bottom: 45px;
+}
+
+.request-heading h1 {
+  margin-bottom: 12px;
+  color: var(--pale);
+  font-family: var(--font-script);
+  font-size: clamp(2.8rem, 7vw, 4rem);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.request-heading p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* CAMPOS */
+
+.form-fields {
+  display: grid;
+  gap: 25px;
+}
+
+.form-group {
+  display: grid;
+  gap: 10px;
+}
+
+.form-group label {
+  color: var(--pale);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.form-group input {
+  height: 52px;
+  border-radius: 3px;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+
+.form-group textarea {
+  width: 100%;
+  min-height: 130px;
+  max-height: 500px;
+  padding: 15px 17px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  outline: none;
+  background: var(--night);
+  color: var(--paper);
+  font-family: var(--font-main);
+  font-size: 0.8rem;
+  line-height: 1.7;
+  resize: vertical;
+  user-select: text;
+  -webkit-user-select: text;
+  transition: border-color 0.25s ease;
+}
+
+.form-group textarea::placeholder {
+  color: var(--muted);
+}
+
+.form-group textarea:focus {
+  border-color: var(--lavender);
+}
+
+
+/* REQUISITOS */
+
+.requirements {
+  margin-top: 55px;
+  padding-top: 30px;
+  border-top: 1px solid var(--border);
+}
+
+.requirements h2 {
+  margin-bottom: 15px;
+  color: var(--pale);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.requirements-intro {
+  margin-bottom: 22px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+.requirements ol {
+  display: grid;
+  gap: 17px;
+  padding-left: 20px;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.8;
+}
+
+.requirements li {
+  padding-left: 5px;
+}
+
+.requirements strong {
+  color: var(--pale);
+}
+
+/* BOTÓN DE ENVÍO */
+
+.submit-request {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 30px;
+  border: 1px solid var(--violet);
+  border-radius: 3px;
+  background: var(--violet);
+  color: var(--paper);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.submit-request:hover {
+  background: var(--plum);
+  border-color: var(--lavender);
+}
+
+.submit-request:focus-visible {
+  outline: 2px solid var(--pale);
+  outline-offset: 4px;
+}
+
+.form-note {
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+  .request-section {
+    padding: 40px 0 70px;
+  }
+
+  .request-heading {
+    margin-bottom: 35px;
+  }
+
+  .requirements {
+    margin-top: 40px;
+  }
+
+  .acceptance {
+    padding: 14px;
+  }
+}

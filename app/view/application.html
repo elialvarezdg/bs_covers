@@ -1,0 +1,158 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0720">
+  <meta name="description" content="Solicita tu portada personalizada para Wattpad.">
+  <title>B.Star</title>
+
+  <!-- Estilos compartidos -->
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- Estilos exclusivos del formulario -->
+  <link rel="stylesheet" href="../css/application.css">
+
+  <script src="../js/application.js" defer></script>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="../../index.html" aria-label="Portadas B.Star, inicio">
+      <span class="brand-script">Portadas B.Star</span>
+    </a>
+
+    <a class="header-cta" href="../../index.html">
+      Volver al catálogo
+    </a>
+  </header>
+
+  <main class="request-main">
+
+    <section class="request-section">
+
+      <div class="request-heading">
+        <h1>Solicita tu portada</h1>
+        <p>
+          Comparte conmigo los detalles de tu historia
+          para comenzar con tu solicitud.
+        </p>
+      </div>
+
+      <form id="request-form">
+
+        <div class="form-fields">
+
+          <div class="form-group">
+            <label for="author-name">Nombre bajo el que publicas *</label>
+            <input
+              type="text"
+              id="author-name"
+              name="authorName"
+              placeholder="Tu nombre de escritor/a"
+              autocomplete="name"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="wattpad-user">Usuario de Wattpad *</label>
+            <input
+              type="text"
+              id="wattpad-user"
+              name="wattpadUser"
+              placeholder="@usuario"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="story-genre">Género de la historia *</label>
+            <input
+              type="text"
+              id="story-genre"
+              name="storyGenre"
+              placeholder="Ej. Romance / Fantasía / Misterio..."
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="story-link">Enlace a la historia *</label>
+            <input
+              type="url"
+              id="story-link"
+              name="storyLink"
+              placeholder="https://www.wattpad.com/..."
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="story-summary">Resumen de la historia</label>
+            <textarea
+                id="story-summary"
+                name="storySummary"
+                placeholder="Cuéntame brevemente de qué trata tu historia..."
+                rows="5"
+                required
+            ></textarea>
+          </div>
+
+
+        </div>
+
+        <section class="requirements">
+
+          <h2>Requisitos para solicitar</h2>
+
+          <p class="requirements-intro">
+            Antes de enviar tu solicitud, asegúrate de cumplir
+            con las siguientes condiciones:
+          </p>
+
+          <ol>
+            <li>
+              La historia debe estar preferentemente concluida
+              o contar con 10 o más capítulos publicados.
+            </li>
+
+            <li>
+              Debes seguir los perfiles de 
+              <a href="https://www.wattpad.com/user/belastar79">Wattpad</a>
+              e 
+              <a href="https://www.instagram.com/belastar79/">Instagram</a>
+              de @belastar79.
+            </li>
+
+            <li>
+              Debes recomendarme con al menos un escritor
+              para ayudar a crecer el proyecto Portadas B.Star.
+            </li>
+          </ol>
+
+        </section>
+
+        <button class="submit-request" type="submit">
+          Enviar solicitud por WhatsApp
+        </button>
+
+        <p class="form-note">
+          Al continuar, WhatsApp se abrirá con los datos de tu solicitud.
+          Deberás enviar el mensaje para completar el proceso.
+        </p>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Diseño y desarrollo por Eli Alvarez</p>
+  </footer>
+
+</body>
+</html>
